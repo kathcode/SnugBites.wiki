@@ -1,2 +1,3 @@
 - [Technical Docs](https://github.com/kathcode/SnugBites/wiki/Technical-Docs)
 - [MVP Roadmap](https://github.com/kathcode/SnugBites/wiki/MVP-Roadmap)
+- [Logo](https://chat.brandmark.io/) (Need to buy)
