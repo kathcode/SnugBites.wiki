@@ -34,3 +34,16 @@
 • Premium recipe packs included
 • Priority support
 • Monthly webinars with pediatric nutritionists
+
+## Add-On Revenue Streams:
+• Affiliate links for baby products (formula, blenders, utensils)
+• Recipe marketplace with 30% commission
+• Gift subscriptions for family/friends
+• Community upsells (webinars, courses)
+
+## Suggested Roadmap:
+1. Build MVP (core logging + recipes + backend)
+2. Launch free app (web + mobile)
+3. Add premium features (charts, sync, export)
+4. Introduce recipe marketplace & affiliates
+5. Build community & expert network
