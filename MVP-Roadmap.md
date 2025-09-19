@@ -34,6 +34,8 @@
 • Premium recipe packs included
 • Priority support
 • Monthly webinars with pediatric nutritionists
+<img width="469" height="275" alt="Screenshot 2025-09-19 at 10 29 11 AM" src="https://github.com/user-attachments/assets/d375b28d-770c-4aea-ac95-f0920543b92d" />
+
 
 ## Add-On Revenue Streams:
 • Affiliate links for baby products (formula, blenders, utensils)
